@@ -24,8 +24,7 @@
       "https://kotoba-zukan.vercel.app",
       "https://daily-lucky.onrender.com/",
       "https://bucolic-biscuit-c637b0.netlify.app/",
-      "https://kids-mini-games.vercel.app",
-      "https://fanza-nine.vercel.app"
+      "https://kids-mini-games.vercel.app"
     ]
   },
   "overrides": {
@@ -52,13 +51,6 @@
         "icon": "./icons/travel-mood.svg",
         "description": "「結局どこへ行けば気分が晴れる？」をひとつのボタンで候補へ変える、旅行のアイスブレイク。細かい日程より先に行きたい方向だけ決めたいとき向け。"
       },
-      "https://fanza-nine.vercel.app": {
-        "audience": "adult",
-        "category": "成人向け",
-        "visibility": "public",
-        "icon": "./icons/fanza.svg",
-        "description": "成人向け题材の試作UI。作品カタログのめくり心地や操作感を、落ち着いた画面で検証するプロトタイプです。"
-      },
       "https://triptune12345.netlify.app": {
         "audience": "normal",
         "category": "公開中",
@@ -71,18 +63,6 @@
         "visibility": "private",
         "displayName": "会社紹介",
         "description": "個人・会社紹介。公開HPには載せない。"
-      },
-      "https://fanza-sample-swipe-bjxf0beqb-ymdhude-4490s-projects.vercel.app": {
-        "audience": "adult",
-        "category": "実験中",
-        "visibility": "public",
-        "description": "fanza-sample-swipe の本番公開ビューをそのまま。グローバルに近い体感速度でチェックできるので、「ローカルと違うかも」を疑うときの検証にも向いています。"
-      },
-      "https://fanza-3zubpj3mk-ymdhude-4490s-projects.vercel.app": {
-        "audience": "adult",
-        "category": "公開中",
-        "visibility": "private",
-        "description": "fanza の本番公開ビューをそのまま。グローバルに近い体感速度でチェックできるので、「ローカルと違うかも」を疑うときの検証にも向いています。"
       },
       "https://sns-crosspost-i6esk5j12-ymdhude-4490s-projects.vercel.app": {
         "audience": "normal",
@@ -214,7 +194,8 @@
       "honjo-outing-map",
       "line-notification-home",
       "neon-biscuit-9a2f37",
-      "juken-navi"
+      "juken-navi",
+      "fanza"
     ],
     "nameSubstrings": [
       "personal-site",
