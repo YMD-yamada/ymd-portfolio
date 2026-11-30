@@ -10,8 +10,9 @@
     "publish-app": "node scripts/publish-app-listing.mjs",
     "studio": "node scripts/studio-server.mjs",
     "dev": "node scripts/studio-server.mjs",
-    "build": "node scripts/sync-apps.mjs",
-    "deploy:pages": "wrangler pages deploy . --project-name=ymd-portfolio-site --commit-dirty=true"
+    "build": "node scripts/sync-apps.mjs && node scripts/build-news.mjs",
+    "deploy:pages": "wrangler pages deploy . --project-name=ymd-portfolio-site --commit-dirty=true",
+    "news": "node scripts/build-news.mjs"
   },
   "devDependencies": {
     "wrangler": "3.90.0"
