@@ -24,20 +24,6 @@
       "visibility": "public",
       "icon": "./icons/kotoba-zukan.svg",
       "rank": "A"
-    },
-    {
-      "id": "github-1203886726",
-      "name": "Fanza",
-      "url": "https://fanza-nine.vercel.app",
-      "description": "成人向け题材の試作UI。作品カタログのめくり心地や操作感を、落ち着いた画面で検証するプロトタイプです。",
-      "source": "github",
-      "kind": "site",
-      "updated": "2026-08-07T15:13:14Z",
-      "category": "成人向け",
-      "visibility": "public",
-      "audience": "adult",
-      "icon": "./icons/fanza.svg",
-      "rank": "A"
     }
   ]
 }
