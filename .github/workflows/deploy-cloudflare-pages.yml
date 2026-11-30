@@ -12,6 +12,10 @@ on:
   workflow_dispatch:
   push:
     branches: ["master", "main"]
+  # プルリクエストごとに「お試し版」を作る（本番には出ない）。
+  # URL は https://<ブランチ名>.ymd-portfolio-site.pages.dev （記号は - に、28文字まで）
+  pull_request:
+    branches: ["master", "main"]
   schedule:
     # 他リポジトリの公開だけ更新された場合も、日次で作品一覧を再取得する（UTC 6:00 ≈ JST 15:00）
     - cron: "0 6 * * *"
@@ -19,7 +23,8 @@ on:
     types: [rebuild-portfolio]
 
 concurrency:
-  group: cloudflare-pages-deploy
+  # 本番とお試し版を別の列にして、お試し版が本番の公開を止めないようにする
+  group: cloudflare-pages-deploy-${{ github.head_ref || 'production' }}
   cancel-in-progress: true
 
 jobs:
@@ -119,4 +124,5 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npm exec -- wrangler pages deploy . --project-name=ymd-portfolio-site --commit-dirty=true
+          DEPLOY_BRANCH: ${{ github.head_ref || github.ref_name }}
+        run: npm exec -- wrangler pages deploy . --project-name=ymd-portfolio-site --commit-dirty=true --branch="$DEPLOY_BRANCH"
