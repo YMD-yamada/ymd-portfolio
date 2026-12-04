@@ -38,7 +38,19 @@ function loadBody(no) {
   if (/<script|on\w+=|javascript:/i.test(body)) throw new Error(`第${no}号にスクリプトが入っています`);
   if (!/id="refs"/.test(body) || !/<a href="https?:\/\//.test(body))
     throw new Error(`第${no}号に参考ページのリンクがありません`);
-  return body;
+  return addDiagramText(body);
+}
+
+// 図（横長の SVG）はスマホでは小さくて読めないので、説明文を箇条書きにして並べる（スマホでは図の代わりに出す）
+function addDiagramText(body) {
+  return body.replace(
+    /(<div class="news-diagram" role="img" aria-label="([^"]+)">[\s\S]*?<\/svg>\s*<\/div>)/g,
+    (all, block, label) => {
+      const items = label.split("。").map((t) => t.trim()).filter(Boolean);
+      const list = items.map((t) => `      <li>${t}。</li>`).join("\n");
+      return `${block}\n    <ul class="news-diagram__text">\n${list}\n    </ul>`;
+    }
+  );
 }
 
 function page({ title, desc, canonical, main }) {
@@ -107,7 +119,13 @@ function issueArticle(it, body, headingTag) {
         </header>
 ${body}
         <p class="news-notice">${NOTICE}</p>
+        <p class="news-share"><a class="btn btn--ghost" href="${shareUrl(it)}" target="_blank" rel="noopener noreferrer">この号を X でシェア</a></p>
       </article>`;
+}
+
+function shareUrl(it) {
+  const text = `週刊 Claude・AIニュース 第${it.no}号「${it.headline}」`;
+  return `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(`${SITE}/news/${it.no}.html`)}`;
 }
 
 const intro = `      <section class="news-intro" aria-labelledby="news-top">
@@ -168,3 +186,13 @@ for (const u of urls) {
 }
 writeFileSync(smPath, sm);
 console.log(`AIニュース: 第${latest.no}号を最新にして ${issues.length} 号ぶん作りました`);
+// 告知文の下書き（issues.json の xPost）があれば、スマホで1回押すと X の投稿画面が開くリンクを出す
+if (latest.xPost) {
+  // X の数え方: URL は23、全角（日本語）は2、半角は1。合計280まで
+  const noUrl = latest.xPost.replace(/https?:\/\/\S+/g, "");
+  const urls = (latest.xPost.match(/https?:\/\/\S+/g) || []).length;
+  const w = [...noUrl].reduce((a, c) => a + (c.codePointAt(0) <= 0x10ff ? 1 : 2), 0) + urls * 23;
+  console.log(`X の告知文: 重み ${w}/280${w > 280 ? "（長すぎます。短くしてください）" : ""}`);
+  if (w > 280) process.exitCode = 1;
+  console.log(`X 投稿リンク: https://x.com/intent/post?text=${encodeURIComponent(latest.xPost)}`);
+}
