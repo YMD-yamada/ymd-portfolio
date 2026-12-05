@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "issues": [
+    {
+      "no": 5,
+      "period": "2026年11月29日〜12月5日",
+      "published": "2026-12-06",
+      "headline": "Claude DesignがClaudeの中へ。前の専用サイトは12/14で終了",
+      "points": [
+        "デザイン機能「Claude Design」がClaudeの中に移った（前の専用サイトは12/14で終了）",
+        "古いモデル「Sonnet 4.6」が12/8にモデル選択から消える",
+        "Apple WatchからClaudeと声で話せるように（全プラン）"
+      ],
+      "xPost": "週刊 Claude・AIニュース 第5号を出しました。\n・Claude DesignがClaudeの中へ（前の専用サイトは12/14まで）\n・Sonnet 4.6が12/8に選択肢から消える\n・Apple WatchでClaudeと話せるように\n期限のある話が2つあるので、早めにどうぞ。\nhttps://ymd-portfolio-site.pages.dev/news/5.html"
+    },
     {
       "no": 4,
       "period": "2026年11月22日〜11月28日",
