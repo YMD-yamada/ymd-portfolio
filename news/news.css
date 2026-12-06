@@ -100,3 +100,4 @@
   body:has(.news-wrap) .nav { flex-wrap: nowrap; overflow-x: auto; gap: 1rem; width: 100%; font-size: .88rem; white-space: nowrap; scrollbar-width: none; }
   body:has(.news-wrap) .nav::-webkit-scrollbar { display: none; }
 }
+.svg-deadline { fill: var(--act); }
