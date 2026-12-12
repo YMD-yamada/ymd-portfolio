@@ -1,0 +1,114 @@
+<div class="news-summary" aria-label="今号の要点">
+  <h2>今号の要点</h2>
+  <ol>
+    <li><b>留守中に代わりに動く「Claude Duet」が試験提供を終え、Proでも使えるようになりました（12/10）。</b>公式の案内に国の制限は書かれていませんが、日本で使えるかはまだ確かめられていません。</li>
+    <li><b>ほかの人が共有したClaudeのページを探せる「Explore」が始まりました（12/9、試験提供）。</b></li>
+    <li><b>OpenAIが新モデル「GPT-6.3 Astra」を出しました（12/11、公式）。</b>Claudeの使い方を変える必要はありません。</li>
+  </ol>
+</div>
+
+<section class="news-block" aria-labelledby="flow">
+  <h2 id="flow">Claude Duet のしくみ</h2>
+  <p>10月に試験提供が始まったDuetが、正式に近い形になりました。自分から動くけれど、大事な操作の前には必ず確認を求めます。</p>
+  <div class="news-diagram" role="img" aria-label="Duetはつないだメールや予定表を見て、やることを見つけて準備する。送信・支払い・削除の前には使う人に確認を求め、許可されたら実行する。対象プランはPro・Max・Ultra・Team（公式）で、日本での提供は未確認。">
+    <svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="svg-head"/></marker></defs>
+      <rect x="10" y="40" width="160" height="100" rx="10" class="svg-box"/>
+      <text x="24" y="64" class="svg-n">1 つないだ道具</text>
+      <text x="24" y="90" class="svg-t">メール・予定表</text>
+      <text x="24" y="112" class="svg-s">など</text>
+      <rect x="200" y="40" width="160" height="100" rx="10" class="svg-ai"/>
+      <text x="214" y="64" class="svg-n">2 Duet</text>
+      <text x="214" y="90" class="svg-t">やることを見つけ</text>
+      <text x="214" y="112" class="svg-s">下準備をする</text>
+      <rect x="390" y="40" width="160" height="100" rx="10" class="svg-me"/>
+      <text x="404" y="64" class="svg-n svg-deadline">3 確認</text>
+      <text x="404" y="90" class="svg-t">送信・支払い・</text>
+      <text x="404" y="112" class="svg-t">削除の前に必ず</text>
+      <rect x="580" y="40" width="130" height="100" rx="10" class="svg-ai"/>
+      <text x="594" y="64" class="svg-n">4 実行</text>
+      <text x="594" y="90" class="svg-t">許可した</text>
+      <text x="594" y="112" class="svg-t">ものだけ</text>
+      <path d="M170,90 L198,90" class="svg-arrow" marker-end="url(#ah)"/>
+      <path d="M360,90 L388,90" class="svg-arrow" marker-end="url(#ah)"/>
+      <path d="M550,90 L578,90" class="svg-arrow" marker-end="url(#ah)"/>
+      <text x="10" y="180" class="svg-s">対象プラン：Pro・Max・Ultra・Team（公式）　日本での提供：未確認</text>
+    </svg>
+  </div>
+</section>
+
+<section class="news-block" aria-labelledby="claude">
+  <h2 id="claude">Claude・Anthropicの更新</h2>
+  <div class="news-legend" aria-label="ラベルの意味">
+    <span><span class="tag t-act">今すぐ役立つ</span> 使い方が変わる</span>
+    <span><span class="tag t-know">知っておく</span> 将来効いてくる</span>
+    <span><span class="tag t-low">関係うすい</span> 企業・開発者向け</span>
+  </div>
+  <ul class="news-items">
+    <li class="news-item"><span class="date">12/10</span><div class="body">
+      <div class="row"><h3>Claude Duet が試験提供を終了</h3><span class="tag t-act">今すぐ役立つ</span></div>
+      <p>メールや予定表などつないだ道具を見て、自分から動く代理エージェント。Pro・Max・Ultra・Teamで使えるようになりました（公式）。国や地域の制限は案内に書かれていません。</p>
+      <p class="why">使う人への影響：メールや予定の下準備を任せられます。日本で使えるかは、Claudeのアプリにメニューが出るかで分かります。お金や口座に関わる道具は、慎重につなぐのがおすすめです。</p>
+    </div></li>
+    <li class="news-item"><span class="date">12/9</span><div class="body">
+      <div class="row"><h3>共有ページを探せる「Explore」</h3><span class="tag t-know">知っておく</span></div>
+      <p>ほかの人が共有したClaudeのページを探して、自分用に複製できる場所です（試験提供、ウェブとデスクトップ、公式）。</p>
+      <p class="why">使う人への影響：自分で共有しない限り、作ったページが勝手に載ることはありません。</p>
+    </div></li>
+    <li class="news-item"><span class="date">12/10</span><div class="body">
+      <div class="row"><h3>ページの招待を別のメールでも受けられる</h3><span class="tag t-know">知っておく</span></div>
+      <p>ページへの招待が別のメールアドレス宛てに届いても、今のClaudeのアカウントで受けられるようになりました（公式）。</p>
+    </div></li>
+    <li class="news-item"><span class="date">12/11</span><div class="body">
+      <div class="row"><h3>Coworkの「Dispatch」が終了</h3><span class="tag t-know">知っておく</span></div>
+      <p>デスクトップ版の「Dispatch」機能が終わりました。データはしばらく保存できます（期限は未記載、公式）。</p>
+      <p class="why">使う人への影響：使っていなければ何もしなくて大丈夫です。</p>
+    </div></li>
+    <li class="news-item"><span class="date">12/8</span><div class="body">
+      <div class="row"><h3>利用ルールの更新（暗号を破る悪用への対策）</h3><span class="tag t-low">関係うすい</span></div>
+      <p>使用ポリシーが更新され、暗号を破る用途への対策が強まりました。普段使いへの影響は見当たりません（公式）。</p>
+    </div></li>
+    <li class="news-item"><span class="date">12/8〜11</span><div class="body">
+      <div class="row"><h3>企業・開発者向け</h3><span class="tag t-low">関係うすい</span></div>
+      <p>アメリカの小規模事業向け会計ソフトQuickBooksとの連携、Slackでの「Claude Tag」正式版（チーム・企業向け）、稼働状況ページの計算方法の変更、Claude Codeの安全性の修正など。</p>
+    </div></li>
+  </ul>
+</section>
+
+<section class="news-block" aria-labelledby="world">
+  <h2 id="world">ほかのAIの動き</h2>
+  <ul class="news-items">
+    <li class="news-item"><span class="date">12/11</span><div class="body">
+      <div class="row"><h3>OpenAIが「GPT-6.3 Astra」を公開</h3><span class="tag t-low">関係うすい</span></div>
+      <p>難しい仕事向けモデルの新しい版です（公式）。</p>
+    </div></li>
+    <li class="news-item"><span class="date">12/5</span><div class="body">
+      <div class="row"><h3>AnthropicとOpenAIが暗号の安全で共同声明</h3><span class="tag t-low">関係うすい</span></div>
+      <p>将来の暗号の安全について、両社が共同で声明を出しました（公式）。</p>
+    </div></li>
+  </ul>
+</section>
+
+<section class="news-block" aria-labelledby="next">
+  <h2 id="next">次回に確認すること</h2>
+  <ul class="news-list">
+    <li>Claude Duet が日本で使えるか</li>
+    <li>家計の管理（パーソナルファイナンス）機能の日本対応（今週も新しい情報なし）</li>
+  </ul>
+  <p class="note">前号でお知らせした、前のClaude Design専用サイトの終了は12/14です。ProプランのFableの扱い（料金に含まれず、使用クレジットのみ）は今週も変わっていません。</p>
+</section>
+
+<section class="news-block" aria-labelledby="refs">
+  <h2 id="refs">参考ページ</h2>
+  <ol class="news-refs">
+    <li><a href="https://claude.com/changelog" target="_blank" rel="noopener">Claude 変更履歴（公式）</a></li>
+    <li><a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">Claude Duet の試験提供終了（公式）</a></li>
+    <li><a href="https://claude.com/changelog/explore-is-now-in-beta" target="_blank" rel="noopener">Explore（公式）</a></li>
+    <li><a href="https://claude.com/changelog/accept-artifact-invites-existing-account" target="_blank" rel="noopener">招待の受け方の変更（公式）</a></li>
+    <li><a href="https://claude.com/changelog/dispatch-is-now-retired" target="_blank" rel="noopener">Dispatch の終了（公式）</a></li>
+    <li><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener">利用ルールの更新（公式）</a></li>
+    <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュース一覧（公式）</a></li>
+    <li><a href="https://releasebot.io/updates/anthropic/claude" target="_blank" rel="noopener">Claude 更新履歴のまとめ（Releasebot）</a></li>
+    <li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 Astra（OpenAI公式）</a></li>
+  </ol>
+</section>
