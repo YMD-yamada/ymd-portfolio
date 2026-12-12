@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "issues": [
+    {
+      "no": 6,
+      "period": "2026年12月6日〜12月12日",
+      "published": "2026-12-13",
+      "headline": "代わりに動く「Claude Duet」がProでも使えるように",
+      "points": [
+        "代わりに動く「Claude Duet」が試験提供を終え、Proでも使えるように（日本での提供は未確認）",
+        "共有されたページを探せる「Explore」が始まった（試験提供）",
+        "OpenAIが新モデル「GPT-6.3 Astra」を公開"
+      ],
+      "xPost": "週刊 Claude・AIニュース 第6号を出しました。\n・代わりに動く「Claude Duet」がProでも使えるように\n・共有ページを探せる「Explore」\n・OpenAIが「GPT-6.3 Astra」\nDuetの仕組みを図にしています。\nhttps://ymd-portfolio-site.pages.dev/news/6.html"
+    },
     {
       "no": 5,
       "period": "2026年11月29日〜12月5日",
