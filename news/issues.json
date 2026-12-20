@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-20",
   "issues": [
+    {
+      "no": 7,
+      "period": "2026年12月13日〜12月19日",
+      "published": "2026-12-20",
+      "headline": "Googleアカウントを複数つなげるように。声の機能も大きく広がる",
+      "points": [
+        "Googleアカウントを複数つなげるように（試験提供・個人向け）",
+        "声の機能が拡大（話しながら資料づくり・対面の通訳・声入力）",
+        "表を作る「Claude Sheets」が正式版に"
+      ],
+      "xPost": "週刊 Claude・AIニュース 第7号を出しました。\n・Googleアカウントを複数つなげるように\n・話しながら資料づくり、対面の通訳など声の機能が拡大\n・表を作る「Claude Sheets」が正式版に\nhttps://ymd-portfolio-site.pages.dev/news/7.html"
+    },
+    {
+      "no": 6,
+      "period": "2026年12月6日〜12月12日",
+      "published": "2026-12-13",
+      "headline": "代わりに動く「Claude Duet」がProでも使えるように",
+      "points": [
+        "代わりに動く「Claude Duet」が試験提供を終え、Proでも使えるように（日本での提供は未確認）",
+        "共有されたページを探せる「Explore」が始まった（試験提供）",
+        "OpenAIが新モデル「GPT-6.3 Astra」を公開"
+      ],
+      "xPost": "週刊 Claude・AIニュース 第6号を出しました。\n・代わりに動く「Claude Duet」がProでも使えるように\n・共有ページを探せる「Explore」\n・OpenAIが「GPT-6.3 Astra」\nDuetの仕組みを図にしています。\nhttps://ymd-portfolio-site.pages.dev/news/6.html"
+    },
     {
       "no": 5,
       "period": "2026年11月29日〜12月5日",
