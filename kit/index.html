@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="スマホで判断するだけで Claude に直しを任せる「工場」の無料キット（ボードの雛形と手順書）" />
+    <link rel="canonical" href="https://ymd-portfolio-site.pages.dev/kit/" />
+    <title>工場キット（無料） · ymd dev</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../legal/legal.css" />
+    <style>
+      .kit-list { list-style: none; padding: 0; margin: 1.2rem 0; display: grid; gap: 0.8rem; }
+      .kit-list li { border: 1px solid currentColor; border-radius: 10px; padding: 0.9rem 1rem; opacity: 0.95; }
+      .kit-list b { display: block; margin-bottom: 0.25rem; }
+      .kit-list small { display: block; margin: 0.2rem 0 0.6rem; opacity: 0.8; }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="../">ymd dev</a>
+        <nav class="nav" aria-label="サイト">
+          <a href="../">トップ</a>
+          <a href="../legal/support">サポート</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="legal-main">
+      <article class="legal-article">
+        <h1>工場キット（無料）</h1>
+        <p class="legal-meta">スマホで判断するだけで、Claude に直しを任せる「工場」の雛形と手順書</p>
+        <p>
+          note の記事「【スマホで判断するだけ】Claude に直しを任せる『工場』の作り方」で使うファイルです。
+          記事の手順2・3で、下の2つのファイルを Claude に渡します。登録やメールアドレスは要りません。
+        </p>
+        <p><a class="btn btn--primary" href="./factory-kit.zip" download>4つまとめてダウンロード（zip）</a></p>
+        <ul class="kit-list">
+          <li>
+            <b>board-template.html</b>
+            <small>工場ボードの雛形。Claude に渡して「工場ボードとして公開して」と頼みます（手順2）。</small>
+            <a href="./board-template.html" download>ダウンロード</a>
+          </li>
+          <li>
+            <b>SKILL-template.md</b>
+            <small>作業員（Claude の定期作業）の手順書。スキルとして保存してもらいます（手順3）。</small>
+            <a href="./SKILL-template.md" download>ダウンロード</a>
+          </li>
+          <li>
+            <b>connect.md（つなぎ方）</b>
+            <small>GitHub をつなぐところから最初の依頼まで、スマホで30分ほどの順番。</small>
+            <a href="./connect.md" download>ダウンロード</a>
+          </li>
+          <li>
+            <b>sample-day.md（見本の1日）</b>
+            <small>実際に動いている工場の、ある朝の記録（名前やURLは外しています）。</small>
+            <a href="./sample-day.md" download>ダウンロード</a>
+          </li>
+        </ul>
+        <h2>気をつけること</h2>
+        <ul>
+          <li>ボードは最初、自分だけが開ける非公開ページです。リンクを人に共有しないでください。</li>
+          <li>パスワードや APIキーは、ボードにもチャットにも書かないでください。</li>
+          <li>OK を押すまで、マージ・投稿・公開は起きません。</li>
+        </ul>
+        <p class="legal-note">
+          うまく動かないときは <a href="https://x.com/ymddev_jp" target="_blank" rel="noopener noreferrer">X（@ymddev_jp）</a> へどうぞ。
+          キットは自由に書き換えて使えます。
+        </p>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__line"><a href="../">← トップへ戻る</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

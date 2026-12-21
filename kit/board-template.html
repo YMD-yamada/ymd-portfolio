@@ -1,0 +1,179 @@
+<title>工場ボード</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Noto+Sans+JP:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work
+   IDEA 工場の検品台：流れてきたカードに OK／やり直し／やめる の判子を押す
+   PICTURE 判断待ちカードの束そのもの（画面写真・お試し版リンク・大きな3つのボタン）
+   COLOUR white / steel panel, black ink, alarm red = 持ち主の判断
+   TYPE Inter Tight（数字）+ Noto Sans JP
+   LAYOUT 上に件数つきタブ、下にカード1列。PCでは2列 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#e6eaee,#23292e);--ink:light-dark(#111416,#eef1f3);--soft:light-dark(#4f585f,#a9b3ba);--line:light-dark(#c3cbd1,#3a434a);--red:#e8251a;--ok:light-dark(#0f7a3d,#4cd987);--card:light-dark(#ffffff,#1d2226)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:20px 40px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--panel);padding-block:18px 0;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1{font:800 clamp(26px,4vw,36px)/1.15 "Noto Sans JP",sans-serif;margin:0 0 4px}
+.sub{color:var(--soft);font-size:14px;margin:0 0 14px}
+.tabs{display:flex;gap:4px;overflow-x:auto}
+.tabs button{font:600 15px "Noto Sans JP",sans-serif;border:0;background:transparent;color:var(--soft);padding:10px 14px;border-radius:8px 8px 0 0;cursor:pointer;white-space:nowrap;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.tabs b{font:700 15px "Inter Tight",sans-serif;margin-left:6px}
+.tabs .hot b{color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chips button{font:600 13px "Noto Sans JP",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;min-height:36px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.c.rev{border-left:5px solid var(--red)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.tag{background:var(--panel);border-radius:99px;padding:2px 9px;white-space:nowrap}
+.tag.k{background:var(--ink);color:var(--bg)}
+.c h2{font-size:18px;line-height:1.4;margin:0}
+.c p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.c img{border-radius:8px;border:1px solid var(--line);max-height:420px;object-fit:contain;background:var(--panel)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{color:var(--ink);font-weight:600;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none}
+.will{font-size:13px;color:var(--soft);background:var(--panel);border-radius:8px;padding:8px 10px}
+.acts{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}
+.acts button,.btn{font:700 15px "Noto Sans JP",sans-serif;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.acts .ok{background:var(--red);border-color:var(--red);color:#fff}
+.acts button:active,.btn:active{transform:translateY(1px)}
+.reply{font-size:14px;border-top:1px dashed var(--line);padding-top:8px;color:var(--soft)}
+.note{font-size:14px;background:var(--panel);border-radius:8px;padding:8px 10px}
+textarea,input,select{font:16px "Noto Sans JP",sans-serif;width:100%;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+label{font-weight:600;font-size:14px;display:block;margin:12px 0 4px}
+.form{max-width:640px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mic{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:0 14px}
+.send{background:var(--ink);color:var(--bg);border-color:var(--ink);width:100%;margin-top:16px}
+.empty{color:var(--soft);padding:40px 0;text-align:center}
+.msg{font-size:14px;color:var(--ok);min-height:1.5em;margin-top:8px}
+.time{color:var(--soft);font-size:12px}
+@media(max-width:600px){.row{grid-template-columns:1fr}.acts{grid-template-columns:1fr 1fr}.acts .ok{grid-column:1/-1}}
+</style>
+
+<header><div class="wrap">
+<h1>工場ボード</h1>
+<p class="sub">依頼を書く・カードに OK を押す。あとは Claude の作業員が進めます。</p>
+<div class="tabs" role="tablist" id="tabs">
+<button role="tab" data-t="review" aria-selected="true" class="hot">判断待ち<b id="n-review">0</b></button>
+<button role="tab" data-t="ask" aria-selected="false">依頼する</button>
+<button role="tab" data-t="doing" aria-selected="false">進行中<b id="n-doing">0</b></button>
+<button role="tab" data-t="done" aria-selected="false">済み</button>
+</div>
+</div></header>
+
+<main class="band"><div class="wrap">
+<div class="chips" id="chips"></div>
+<div id="view-list"><div class="list" id="list"></div><div class="empty" id="empty" hidden></div></div>
+<form class="form" id="view-ask" hidden>
+<div class="row">
+<div><label for="f-project">プロジェクト</label><select id="f-project"></select></div>
+<div><label for="f-kind">種類</label><select id="f-kind">
+<option value="fix">直してほしい</option><option value="idea">新しいアプリ・機能の案</option><option value="sns">SNS・記事にしてほしい</option><option value="voice">SNSの声を貼る（コメントなど）</option><option value="other">そのほか</option></select></div>
+</div>
+<label for="f-app">アプリ（分かれば）</label>
+<input id="f-app" list="apps" placeholder="例：ことばずかん" autocomplete="off">
+<datalist id="apps"></datalist>
+<label for="f-text">してほしいこと</label>
+<textarea id="f-text" placeholder="例：ずかんの最後のページで「もどる」が押しにくい。もっと大きく"></textarea>
+<button type="button" class="btn mic" id="mic" hidden>話して入力</button>
+<button type="submit" class="btn send">依頼を送る</button>
+<div class="msg" id="msg" role="status"></div>
+</form>
+</div></main>
+
+<script>
+{
+// ▼ ここだけ自分用に書き換える（プロジェクト名は Claude のプロジェクト名と同じにする）
+const PROJECTS=["わたしのアプリ","そのほか"];
+const APPS=["アプリA","アプリB"];
+// ▲ ここまで
+const KIND={fix:"直し",pr:"直し（PR）",idea:"新しい案",sns:"SNS投稿",zenn:"Zenn記事",publish:"公開・ランク",info:"お知らせ",voice:"みんなの声",other:"そのほか"};
+const ST={new:"受付待ち",working:"作業中",review:"判断待ち",ok:"OK・仕上げ中",redo:"やり直し待ち",stop:"やめた",done:"済み"};
+const GROUP={review:["review"],doing:["new","working","ok","redo"],done:["done","stop"]};
+const $=id=>document.getElementById(id);
+let tab="review",proj="すべて",cards=[],db=null;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>{u=String(u||"");return /^https:\/\//.test(u)||u.startsWith("/_blob/")?u:""};
+const when=t=>{if(!t)return"";const d=new Date(t);return (d.getMonth()+1)+"/"+d.getDate()+" "+d.getHours()+":"+String(d.getMinutes()).padStart(2,"0")};
+$("f-project").innerHTML=PROJECTS.map(p=>`<option>${esc(p)}</option>`).join("");
+$("apps").innerHTML=APPS.map(a=>`<option value="${esc(a)}">`).join("");
+function chips(){
+  const ps=["すべて",...new Set(cards.map(c=>c.project||"そのほか"))];
+  $("chips").innerHTML=tab==="ask"?"":ps.map(p=>`<button type="button" aria-pressed="${p===proj}" data-p="${esc(p)}">${esc(p)}</button>`).join("");
+}
+function card(c){
+  const rev=c.status==="review";
+  const img=safe(c.img),pv=safe(c.preview),pr=safe(c.pr),lk=safe(c.link);
+  let acts="";
+  if(rev&&c.kind==="info")acts=`<div class="acts"><button class="ok" data-a="done" data-id="${esc(c.id)}" style="grid-column:1/-1">見た</button></div>`;
+  else if(rev)acts=`<div class="acts"><button class="ok" data-a="ok" data-id="${esc(c.id)}">OK</button><button data-a="redo" data-id="${esc(c.id)}">やり直し</button><button data-a="stop" data-id="${esc(c.id)}">やめる</button></div>`;
+  return `<article class="c${rev?" rev":""}">
+<div class="meta"><span class="tag k">${esc(KIND[c.kind]||c.kind||"依頼")}</span><span class="tag">${esc(c.project||"")}</span>${c.app?`<span class="tag">${esc(c.app)}</span>`:""}<span class="tag">${esc(ST[c.status]||c.status||"")}</span><span class="time">${esc(when(c.updatedAt||c.createdAt))}</span></div>
+<h2>${esc(c.title||c.body||"")}</h2>
+${c.title&&c.body?`<p>${esc(c.body)}</p>`:""}
+${img?`<img src="${esc(img)}" alt="画面写真" loading="lazy">`:""}
+${pv||pr||lk?`<div class="links">${pv?`<a href="${esc(pv)}">お試し版を開く</a>`:""}${lk?`<a href="${esc(lk)}">中身を見る</a>`:""}${pr?`<a href="${esc(pr)}">変更の中身（GitHub）</a>`:""}</div>`:""}
+${c.count?`<div class="will">同じような声：${esc(c.count)}件${c.score?`　おすすめ度：${esc(c.score)}`:""}${c.why?`<br>理由：${esc(c.why)}`:""}</div>`:""}
+${Array.isArray(c.quotes)&&c.quotes.length?c.quotes.slice(0,3).map(q=>`<p style="border-left:3px solid var(--line);padding-left:10px;color:var(--soft);font-size:14px">${esc(q)}</p>`).join(""):""}
+${rev&&c.willDo?`<div class="will">OKを押すと：${esc(c.willDo)}</div>`:""}
+${c.note?`<div class="note">あなたのひとこと：${esc(c.note)}</div>`:""}
+${c.reply?`<div class="reply">Claude：${esc(c.reply)}</div>`:""}
+${acts}</article>`;
+}
+function render(){
+  const isAsk=tab==="ask";
+  $("view-ask").hidden=!isAsk;$("view-list").hidden=isAsk;
+  $("n-review").textContent=cards.filter(c=>c.status==="review").length;
+  $("n-doing").textContent=cards.filter(c=>GROUP.doing.includes(c.status)).length;
+  chips();
+  if(isAsk)return;
+  let xs=cards.filter(c=>GROUP[tab].includes(c.status)&&(proj==="すべて"||(c.project||"そのほか")===proj));
+  xs.sort((a,b)=>(b.updatedAt||b.createdAt||0)-(a.updatedAt||a.createdAt||0));
+  if(tab==="done")xs=xs.slice(0,40);
+  $("list").innerHTML=xs.map(card).join("");
+  const e=$("empty");e.hidden=xs.length>0;
+  e.textContent=db?{review:"判断待ちはありません。作業員が用意したら、ここに並びます。",doing:"進行中のものはありません。「依頼する」から送れます。",done:"まだ済んだものはありません。"}[tab]:"読み込み中…（しばらく出ない場合は開き直してください）";
+}
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.t;[...$("tabs").children].forEach(x=>x.setAttribute("aria-selected",x===b));try{localStorage.setItem("tab",tab)}catch(_){}render()});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;proj=b.dataset.p;render()});
+$("list").addEventListener("click",async e=>{
+  const b=e.target.closest("button[data-a]");if(!b||!db)return;
+  const id=b.dataset.id,a=b.dataset.a,patch={status:a,updatedAt:Date.now(),decidedAt:Date.now()};
+  if(a==="redo"){const art=b.closest("article");let t=art.querySelector("textarea");
+    if(!t){art.querySelector(".acts").insertAdjacentHTML("beforebegin",'<textarea placeholder="どこをどう直してほしいか、ひとこと"></textarea>');art.querySelector("textarea").focus();return}
+    if(!t.value.trim()){t.focus();return}patch.note=t.value.trim()}
+  b.disabled=true;
+  try{await db.doc("cards/"+id).update(patch)}catch(err){b.disabled=false;alertBox(b,"保存できませんでした。もう一度押してください")}
+});
+function alertBox(el,t){const m=document.createElement("div");m.className="note";m.textContent=t;el.closest("article").appendChild(m)}
+$("view-ask").addEventListener("submit",async e=>{
+  e.preventDefault();const text=$("f-text").value.trim();if(!text){$("f-text").focus();return}
+  if(!db){$("msg").textContent="まだつながっていません。少し待ってからもう一度";return}
+  const now=Date.now();
+  try{await db.collection("cards").add({project:$("f-project").value,kind:$("f-kind").value,app:$("f-app").value.trim(),body:text,status:"new",from:"owner",createdAt:now,updatedAt:now});
+    $("f-text").value="";$("f-app").value="";$("msg").textContent="送りました。次の作業の時間に Claude が取りかかります。";
+  }catch(err){$("msg").textContent="送れませんでした。もう一度押してください"}
+});
+try{const t=localStorage.getItem("tab");if(t&&(GROUP[t]||t==="ask")){tab=t;[...$("tabs").children].forEach(x=>x.setAttribute("aria-selected",x.dataset.t===t))}}catch(_){}
+render();
+(async()=>{
+  db=await window.claude?.use?.("db")??null;
+  if(!db){$("empty").textContent="このページはデータにつながっていません。claude.ai で開いてください。";return}
+  const timer=setTimeout(()=>{if(!cards.length)render()},10000);
+  db.collection("cards").onSnapshot(s=>{clearTimeout(timer);cards=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{clearTimeout(timer);$("empty").hidden=false;$("empty").textContent="読み込めませんでした。開き直してください。"});
+  render();
+  const d=await window.claude?.use?.("dictation")??null;
+  if(d){const m=$("mic");m.hidden=false;let on=false;
+    d.onFinal(({text})=>{$("f-text").value+=( $("f-text").value?" ":"")+text});
+    d.onState(({state})=>{on=state==="listening"||state==="starting";m.textContent=on?"止める":"話して入力"});
+    m.addEventListener("click",()=>{if(on){d.stop().catch(()=>{})}else{d.start({language:"ja"}).catch(()=>{})}});
+  }
+})();
+}
+</script>
