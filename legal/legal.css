@@ -47,6 +47,11 @@
   text-underline-offset: 0.15em;
 }
 
+/* 本文のリンク色がボタンにもかかり、紺のボタンの文字が見えなかった */
+.legal-article a.btn--primary {
+  color: #fff;
+}
+
 .site-footer__links {
   display: flex;
   flex-wrap: wrap;
