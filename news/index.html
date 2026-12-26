@@ -4,13 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
-    <meta name="description" content="最新号（第7号）：Googleアカウントを複数つなげるように（試験提供・個人向け）／声の機能が拡大（話しながら資料づくり・対面の通訳・声入力）／表を作る「Claude Sheets」が正式版に" />
+    <meta name="description" content="最新号（第8号）：新モデル「Opus 5.6」「Sonnet 5.6」が登場（1/3までProの使用量が最大2倍）／プロジェクト同士がメッセージを送れるように（試験提供）／説明するだけで3Dモデルを作る「3D Builds」（試験提供）" />
     <meta name="theme-color" content="#1a2a4a" />
     <link rel="canonical" href="https://ymd-portfolio-site.pages.dev/news/" />
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="ymd dev" />
     <meta property="og:title" content="週刊 Claude・AIニュース | ymd dev" />
-    <meta property="og:description" content="最新号（第7号）：Googleアカウントを複数つなげるように（試験提供・個人向け）／声の機能が拡大（話しながら資料づくり・対面の通訳・声入力）／表を作る「Claude Sheets」が正式版に" />
+    <meta property="og:description" content="最新号（第8号）：新モデル「Opus 5.6」「Sonnet 5.6」が登場（1/3までProの使用量が最大2倍）／プロジェクト同士がメッセージを送れるように（試験提供）／説明するだけで3Dモデルを作る「3D Builds」（試験提供）" />
     <meta property="og:url" content="https://ymd-portfolio-site.pages.dev/news/" />
     <meta property="og:image" content="https://ymd-portfolio-site.pages.dev/og.png" />
     <meta property="og:locale" content="ja_JP" />
@@ -42,52 +42,50 @@
         <p class="news-eyebrow">ymd dev ・ 毎週日曜更新</p>
         <h1 id="news-top" class="news-h1">週刊 Claude・AIニュース</h1>
         <p class="news-lede">Claudeをふだん使いする人向けに、その週の大事な更新を平易な日本語でまとめています。情報はAIで集め、公式発表で確かめています。1つの情報源だけで確かめた内容には「報道による」「まとめサイト経由」と書いています。</p>
-        <p class="news-updated">最終更新：2026年12月20日</p>
+        <p class="news-updated">最終更新：2026年12月27日</p>
       </section>
-      <article class="news-issue" aria-labelledby="issue-7">
+      <article class="news-issue" aria-labelledby="issue-8">
         <header class="news-head">
-          <p class="news-eyebrow">第7号 ・ 対象期間 2026年12月13日〜12月19日 ・ 2026年12月20日公開</p>
-          <h2 id="issue-7" class="news-title">Googleアカウントを複数つなげるように。声の機能も大きく広がる</h2>
+          <p class="news-eyebrow">第8号 ・ 対象期間 2026年12月20日〜12月26日 ・ 2026年12月27日公開</p>
+          <h2 id="issue-8" class="news-title">新モデル「Opus 5.6」「Sonnet 5.6」登場。1/3まで使用量2倍</h2>
         </header>
 <div class="news-summary" aria-label="今号の要点">
   <h2>今号の要点</h2>
   <ol>
-    <li><b>Googleのアカウントを複数つなげるようになりました（12/16、試験提供・個人向け）。</b>GmailやカレンダーやドライブをGoogleアカウントごとにつなぎ、1つのチャットで使えます。</li>
-    <li><b>声の機能が大きく広がりました（12/17）。</b>話しながら資料づくりを頼める、スマホで対面の会話を通訳する（試験提供）、パソコンで声で文字入力する（試験提供）など。</li>
-    <li><b>表を作る「Claude Sheets」が正式版になりました（12/17）。</b>家計簿や管理表などを頼むと、編集できる表で返ってきます。</li>
+    <li><b>新しいモデル「Opus 5.6」と「Sonnet 5.6」が出ました（12/21、有料プランすべて）。</b>1月3日まではProの使用量が最大2倍になるキャンペーン中です。Opus 5.5も引き続き選べます。</li>
+    <li><b>プロジェクト同士がメッセージを送り合えるようになりました（12/22、試験提供・Pro対象）。</b>あるプロジェクトから別のプロジェクトに質問し、答えをもらえます。</li>
+    <li><b>説明するだけで3Dモデルを作れる「3D Builds」が始まりました（12/21、試験提供・個人向け）。</b></li>
   </ol>
 </div>
 
 <section class="news-block" aria-labelledby="flow">
-  <h2 id="flow">Googleアカウントを複数つなぐ</h2>
-  <p>これまではClaudeにつなげるGoogleアカウントは1つだけでした。今週から、複数を同時につなげられます（試験提供）。</p>
-  <div class="news-diagram" role="img" aria-label="以前はGoogleアカウント1つだけをClaudeにつないでいた。今は複数のGoogleアカウントを同じチャットにつなげる（12/16から、試験提供）。">
+  <h2 id="flow">プロジェクト同士のやりとり</h2>
+  <p>これまでプロジェクトをまたぐ情報は、自分で書き写す必要がありました。これからは、プロジェクトが直接ほかのプロジェクトに聞けます。</p>
+  <div class="news-diagram" role="img" aria-label="プロジェクトAが別のプロジェクトBにメッセージを送る。初回はClaudeが許可を求め、使う人が一度だけ許可か常に許可を選ぶ。BはAに答えを返す（設定でオフにもできる）。">
     <svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg">
       <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="svg-head"/></marker></defs>
-      <text x="10" y="22" class="svg-n">これまで</text>
-      <rect x="10" y="34" width="200" height="56" rx="10" class="svg-box"/>
-      <text x="26" y="58" class="svg-t">Googleアカウント A</text>
-      <text x="26" y="78" class="svg-s">Gmail・予定・ドライブ</text>
-      <path d="M212,62 L298,62" class="svg-arrow" marker-end="url(#ah)"/>
-      <rect x="300" y="34" width="150" height="56" rx="10" class="svg-ai"/>
-      <text x="316" y="67" class="svg-t">Claude</text>
-      <text x="10" y="122" class="svg-n svg-deadline">12/16から（試験提供）</text>
-      <rect x="10" y="134" width="200" height="30" rx="8" class="svg-box"/>
-      <text x="26" y="154" class="svg-s">Googleアカウント A</text>
-      <rect x="10" y="170" width="200" height="30" rx="8" class="svg-box"/>
-      <text x="26" y="190" class="svg-s">Googleアカウント B・C …</text>
-      <path d="M212,149 L298,165" class="svg-arrow" marker-end="url(#ah)"/>
-      <path d="M212,185 L298,172" class="svg-arrow" marker-end="url(#ah)"/>
-      <rect x="300" y="140" width="150" height="56" rx="10" class="svg-me"/>
-      <text x="316" y="164" class="svg-t">Claude</text>
-      <text x="316" y="184" class="svg-s">1つのチャットで両方</text>
-      <text x="480" y="166" class="svg-s">個人用と別のアカウントも</text>
-      <text x="480" y="184" class="svg-s">まとめて扱える</text>
+      <rect x="10" y="50" width="190" height="90" rx="10" class="svg-ai"/>
+      <text x="26" y="76" class="svg-n">1 プロジェクトA</text>
+      <text x="26" y="102" class="svg-t">質問を送る</text>
+      <text x="26" y="122" class="svg-s">例：旅行の計画 → 予定表</text>
+      <rect x="265" y="50" width="190" height="90" rx="10" class="svg-me"/>
+      <text x="281" y="76" class="svg-n svg-deadline">2 初回だけ確認</text>
+      <text x="281" y="102" class="svg-t">許可を選ぶ</text>
+      <text x="281" y="122" class="svg-s">一度だけ／常に許可</text>
+      <rect x="520" y="50" width="190" height="90" rx="10" class="svg-ai"/>
+      <text x="536" y="76" class="svg-n">3 プロジェクトB</text>
+      <text x="536" y="102" class="svg-t">答えを返す</text>
+      <text x="536" y="122" class="svg-s">設定でオフにもできる</text>
+      <path d="M200,95 L263,95" class="svg-arrow" marker-end="url(#ah)"/>
+      <path d="M455,95 L518,95" class="svg-arrow" marker-end="url(#ah)"/>
+      <path d="M615,140 C615,190 105,190 105,142" class="svg-arrow" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+      <text x="300" y="200" class="svg-s">答えがAに戻る</text>
     </svg>
   </div>
     <ul class="news-diagram__text">
-      <li>以前はGoogleアカウント1つだけをClaudeにつないでいた。</li>
-      <li>今は複数のGoogleアカウントを同じチャットにつなげる（12/16から、試験提供）。</li>
+      <li>プロジェクトAが別のプロジェクトBにメッセージを送る。</li>
+      <li>初回はClaudeが許可を求め、使う人が一度だけ許可か常に許可を選ぶ。</li>
+      <li>BはAに答えを返す（設定でオフにもできる）。</li>
     </ul>
 </section>
 
@@ -99,33 +97,32 @@
     <span><span class="tag t-low">関係うすい</span> 企業・開発者向け</span>
   </div>
   <ul class="news-items">
-    <li class="news-item"><span class="date">12/16</span><div class="body">
-      <div class="row"><h3>Googleアカウントを複数つなげる</h3><span class="tag t-act">今すぐ役立つ</span></div>
-      <p>Gmail・カレンダー・ドライブを、複数のGoogleアカウント分つないで、1つのチャットで使えるようになりました（試験提供、個人向け、公式）。</p>
-      <p class="why">使う人への影響：Googleアカウントを複数持っている人は、メールを転送して1つに集めなくても、それぞれを直接Claudeに読ませられるようになります。仕事用のアカウントをつなぐときは、勤め先のルールを確かめてください。</p>
+    <li class="news-item"><span class="date">12/21</span><div class="body">
+      <div class="row"><h3>Opus 5.6 と Sonnet 5.6 が登場</h3><span class="tag t-act">今すぐ役立つ</span></div>
+      <p>Opus 5.6は資料を深く読み、自分の作業を見直す力が上がり、図やグラフ、3D、画面づくりが大きく得意になりました。有料プランすべてで使えます。12/21〜1/3はProなどで使用量が最大2倍です（公式）。Opus 5.5も引き続き選べます。</p>
+      <p class="why">使う人への影響：図や資料づくりが多い人に向いています。使用量が2倍の1/3までに、モデル選択でOpus 5.6を試してみる価値があります。</p>
     </div></li>
-    <li class="news-item"><span class="date">12/17</span><div class="body">
-      <div class="row"><h3>声で話しながら作業を頼める</h3><span class="tag t-act">今すぐ役立つ</span></div>
-      <p>音声モードで話している間に、Claudeが資料・文書・表を作ってくれるようになりました（Pro・Max・Ultra・Team）。音声モードの対応言語は15から50に増えました（英語以外は試験提供）。</p>
-      <p class="why">使う人への影響：手がふさがっているときに、スマホに話しかけるだけで頼みごとが進められます。日本語で使えるかは、アプリで試すと分かります（公式の一覧は未確認）。</p>
+    <li class="news-item"><span class="date">12/22</span><div class="body">
+      <div class="row"><h3>プロジェクト同士がメッセージを送れる</h3><span class="tag t-act">今すぐ役立つ</span></div>
+      <p>1つのプロジェクトから別のプロジェクトに質問して、答えを受け取れます。初回はClaudeが「一度だけ許可」か「常に許可」を聞きます（試験提供、Pro・Max・Ultra、公式）。</p>
+      <p class="why">使う人への影響：プロジェクトを複数使い分けている人は、内容を書き写さずに済みます。許可を求められたら「一度だけ許可」を選べば安心です。</p>
     </div></li>
-    <li class="news-item"><span class="date">12/17</span><div class="body">
-      <div class="row"><h3>「Claude Sheets」が正式版に</h3><span class="tag t-know">知っておく</span></div>
-      <p>管理表・予算表などを頼むと、編集できる表で返ってきます（公式）。対象プランは案内に書かれていません。</p>
-      <p class="why">使う人への影響：簡単な表ならClaudeの中で完結します。お金の実データを入れるかは慎重に決めるのがおすすめです。</p>
+    <li class="news-item"><span class="date">12/21</span><div class="body">
+      <div class="row"><h3>説明するだけで3Dモデル「3D Builds」</h3><span class="tag t-know">知っておく</span></div>
+      <p>作りたい物を言葉で説明すると、Claudeが3Dモデルを作り、直しながら仕上げられます（試験提供、個人向け、公式）。</p>
+      <p class="why">使う人への影響：3Dプリンターで小物を作る人は、設計の手間が減りそうです。</p>
     </div></li>
-    <li class="news-item"><span class="date">12/17</span><div class="body">
-      <div class="row"><h3>対面の通訳とパソコンでの声入力</h3><span class="tag t-know">知っておく</span></div>
-      <p>スマホで目の前の相手との会話を通訳する機能（Pro・Max・Ultra、試験提供）と、デスクトップ版で声を文字にしてほかのアプリに入力する機能（試験提供）が出ました（公式）。</p>
+    <li class="news-item"><span class="date">12/21</span><div class="body">
+      <div class="row"><h3>Duetでモデルと考える深さを選べる</h3><span class="tag t-know">知っておく</span></div>
+      <p>Claude Duetで使うモデルと、どれくらい深く考えさせるかを選べるようになりました（Pro・Max・Ultra、公式）。</p>
     </div></li>
-    <li class="news-item"><span class="date">12/18</span><div class="body">
-      <div class="row"><h3>クラウドのブラウザが保存したログインを使える</h3><span class="tag t-know">知っておく</span></div>
-      <p>Claudeのクラウド上のブラウザが、保存しておいたログイン情報でサイトに入れるようになりました（試験提供、公式）。</p>
-      <p class="why">使う人への影響：銀行や証券などお金に関わるサイトのログインは、保存しないほうが安心です。</p>
+    <li class="news-item"><span class="date">12/21</span><div class="body">
+      <div class="row"><h3>Claudeの「憲法」を更新</h3><span class="tag t-know">知っておく</span></div>
+      <p>Claudeの性格やふるまいの目標を書いた文書が更新されました（公式）。使い方の変更はいりません。</p>
     </div></li>
-    <li class="news-item"><span class="date">12/16〜18</span><div class="body">
-      <div class="row"><h3>開発者・企業向けと期限のお知らせ</h3><span class="tag t-low">関係うすい</span></div>
-      <p>PowerPointで複数のスライドを同時に作る機能、プラグインへの「Claudeでログイン」、Claude Codeの自動モードの変更（2027/2/16）、古いSSHの鍵方式の停止（早ければ2027/1/4）など。</p>
+    <li class="news-item"><span class="date">12/21</span><div class="body">
+      <div class="row"><h3>開発者向けと期限のお知らせ</h3><span class="tag t-low">関係うすい</span></div>
+      <p>新モデルでの出力形式の変更、Claude Codeの試験的な「アドバイザー」機能が1/5から標準でオフ、企業向けのデータ保存の説明など。</p>
     </div></li>
   </ul>
 </section>
@@ -133,9 +130,13 @@
 <section class="news-block" aria-labelledby="world">
   <h2 id="world">ほかのAIの動き</h2>
   <ul class="news-items">
-    <li class="news-item"><span class="date">12/18</span><div class="body">
-      <div class="row"><h3>OpenAIが映像つきの会話モデル「GPT-Live-1.2」</h3><span class="tag t-low">関係うすい</span></div>
-      <p>声と映像で同時にやりとりできる新しい会話モデルを公開しました（公式）。</p>
+    <li class="news-item"><span class="date">12/21</span><div class="body">
+      <div class="row"><h3>OpenAIが「Voyager」と「GPT-6.2 Cyber」を公開</h3><span class="tag t-low">関係うすい</span></div>
+      <p>新しい製品「Voyager」と、セキュリティ向けモデルを発表しました（OpenAI公式の見出しで確認）。</p>
+    </div></li>
+    <li class="news-item"><span class="date">12/22</span><div class="body">
+      <div class="row"><h3>OpenAI、金融業界向けChatGPTを更新</h3><span class="tag t-low">関係うすい</span></div>
+      <p>金融機関向けの機能を発表しました（公式）。</p>
     </div></li>
   </ul>
 </section>
@@ -143,36 +144,35 @@
 <section class="news-block" aria-labelledby="next">
   <h2 id="next">次回に確認すること</h2>
   <ul class="news-list">
-    <li>Googleアカウントの複数接続が全員に届いたか</li>
-    <li>音声モードと通訳の日本語対応</li>
+    <li>プロジェクト同士のメッセージが全員に届いたか</li>
+    <li>使用量2倍キャンペーンの終了（1/3）後の扱い</li>
     <li>家計の管理（パーソナルファイナンス）機能の日本対応（今週も新しい情報なし）</li>
   </ul>
-  <p class="note">Claude Duet の公式の除外地域はEEA・英国・スイスのみで、日本は含まれていません。ProプランのFableの扱い（料金に含まれず、使用クレジットのみ）は今週も変わっていません。</p>
+  <p class="note">ProプランのFableの扱い（料金に含まれず、使用クレジットのみ）は今週も変わっていません。</p>
 </section>
 
 <section class="news-block" aria-labelledby="refs">
   <h2 id="refs">参考ページ</h2>
   <ol class="news-refs">
+    <li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Opus 5.6 と Sonnet 5.6（公式）</a></li>
     <li><a href="https://claude.com/changelog" target="_blank" rel="noopener">Claude 変更履歴（公式）</a></li>
-    <li><a href="https://claude.com/changelog/connect-multiple-google-accounts" target="_blank" rel="noopener">Googleアカウントを複数つなぐ（公式）</a></li>
-    <li><a href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener">声で話しながら作業を頼む（公式）</a></li>
-    <li><a href="https://claude.com/changelog/more-voice-and-dictation-languages" target="_blank" rel="noopener">音声・声入力の対応言語の追加（公式）</a></li>
-    <li><a href="https://claude.com/changelog/claude-translates-face-to-face-conversations" target="_blank" rel="noopener">対面の通訳（公式）</a></li>
-    <li><a href="https://claude.com/changelog/dictate-with-quick-write" target="_blank" rel="noopener">デスクトップ版の声入力（公式）</a></li>
-    <li><a href="https://claude.com/changelog/claude-sheets-is-generally-available" target="_blank" rel="noopener">Claude Sheets 正式版（公式）</a></li>
-    <li><a href="https://claude.com/changelog/saved-logins-for-browser-tasks" target="_blank" rel="noopener">保存したログインの利用（公式）</a></li>
-    <li><a href="https://claude.com/changelog/auto-mode-changes-february-16" target="_blank" rel="noopener">自動モードの変更（公式）</a></li>
-    <li><a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">Claude Duet の提供地域（公式）</a></li>
-    <li><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">GPT-Live-1.2（OpenAI公式）</a></li>
+    <li><a href="https://claude.com/changelog/projects-can-message-each-other" target="_blank" rel="noopener">プロジェクト同士のメッセージ（公式）</a></li>
+    <li><a href="https://claude.com/changelog/design-3d-parts-in-claude" target="_blank" rel="noopener">3D Builds（公式）</a></li>
+    <li><a href="https://claude.com/changelog/choose-claude-duet-model-on-more-plans" target="_blank" rel="noopener">Duetのモデル選択（公式）</a></li>
+    <li><a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener">Claudeの憲法の更新（公式）</a></li>
+    <li><a href="https://claude.com/changelog/claude-code-advisor-turns-off-by-default" target="_blank" rel="noopener">Claude Code アドバイザーの停止（公式）</a></li>
+    <li><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">OpenAI Voyager（OpenAI公式）</a></li>
+    <li><a href="https://openai.com/index/introducing-gpt-6-2-cyber/" target="_blank" rel="noopener">GPT-6.2 Cyber（OpenAI公式）</a></li>
   </ol>
 </section>
 
         <p class="news-notice">このページは個人がAIの手を借りてまとめたもので、Anthropic社の公式ページではありません。内容は各社の公式発表をもとにしていますが、正確な情報は参考ページでご確認ください。</p>
-        <p class="news-share"><a class="btn btn--ghost" href="https://x.com/intent/post?text=%E9%80%B1%E5%88%8A%20Claude%E3%83%BBAI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%20%E7%AC%AC7%E5%8F%B7%E3%80%8CGoogle%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%82%92%E8%A4%87%E6%95%B0%E3%81%A4%E3%81%AA%E3%81%92%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%80%82%E5%A3%B0%E3%81%AE%E6%A9%9F%E8%83%BD%E3%82%82%E5%A4%A7%E3%81%8D%E3%81%8F%E5%BA%83%E3%81%8C%E3%82%8B%E3%80%8D&url=https%3A%2F%2Fymd-portfolio-site.pages.dev%2Fnews%2F7.html" target="_blank" rel="noopener noreferrer">この号を X でシェア</a></p>
+        <p class="news-share"><a class="btn btn--ghost" href="https://x.com/intent/post?text=%E9%80%B1%E5%88%8A%20Claude%E3%83%BBAI%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%20%E7%AC%AC8%E5%8F%B7%E3%80%8C%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB%E3%80%8COpus%205.6%E3%80%8D%E3%80%8CSonnet%205.6%E3%80%8D%E7%99%BB%E5%A0%B4%E3%80%821%2F3%E3%81%BE%E3%81%A7%E4%BD%BF%E7%94%A8%E9%87%8F2%E5%80%8D%E3%80%8D&url=https%3A%2F%2Fymd-portfolio-site.pages.dev%2Fnews%2F8.html" target="_blank" rel="noopener noreferrer">この号を X でシェア</a></p>
       </article>
       <section class="news-archive" aria-labelledby="archive">
         <h2 id="archive">これまでの号</h2>
         <ul>
+          <li><a href="./8.html"><span class="news-archive__no">第8号</span><span class="news-archive__t">新モデル「Opus 5.6」「Sonnet 5.6」登場。1/3まで使用量2倍</span><span class="news-archive__d">2026年12月20日〜12月26日</span></a></li>
           <li><a href="./7.html"><span class="news-archive__no">第7号</span><span class="news-archive__t">Googleアカウントを複数つなげるように。声の機能も大きく広がる</span><span class="news-archive__d">2026年12月13日〜12月19日</span></a></li>
           <li><a href="./6.html"><span class="news-archive__no">第6号</span><span class="news-archive__t">代わりに動く「Claude Duet」がProでも使えるように</span><span class="news-archive__d">2026年12月6日〜12月12日</span></a></li>
           <li><a href="./5.html"><span class="news-archive__no">第5号</span><span class="news-archive__t">Claude DesignがClaudeの中へ。前の専用サイトは12/14で終了</span><span class="news-archive__d">2026年11月29日〜12月5日</span></a></li>

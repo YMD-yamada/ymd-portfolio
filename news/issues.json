@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "issues": [
+    {
+      "no": 8,
+      "period": "2026年12月20日〜12月26日",
+      "published": "2026-12-27",
+      "headline": "新モデル「Opus 5.6」「Sonnet 5.6」登場。1/3まで使用量2倍",
+      "points": [
+        "新モデル「Opus 5.6」「Sonnet 5.6」が登場（1/3までProの使用量が最大2倍）",
+        "プロジェクト同士がメッセージを送れるように（試験提供）",
+        "説明するだけで3Dモデルを作る「3D Builds」（試験提供）"
+      ],
+      "xPost": "週刊 Claude・AIニュース 第8号を出しました。\n・新モデル Opus 5.6／Sonnet 5.6（1/3まで使用量最大2倍）\n・プロジェクト同士がメッセージを送れるように\n・説明するだけで3Dモデル「3D Builds」\nhttps://ymd-portfolio-site.pages.dev/news/8.html"
+    },
     {
       "no": 7,
       "period": "2026年12月13日〜12月19日",
