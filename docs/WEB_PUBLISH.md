@@ -7,7 +7,7 @@
 | サイト | URL | 用途 | 載せるもの |
 |---|---|---|---|
 | ポートフォリオ（このHP） | https://ymd-portfolio-site.pages.dev/ | 人向け・SNS入口 | 公開 Web 制作物すべて。ストア申請中はカードに法務リンク |
-| ストア法務ハブ | https://personal-site-taupe-gamma.vercel.app/ | App Store / Play / MS Store 提出 | ストア申請アプリのみ |
+| ストア法務ハブ | https://personal-site-ymd.pages.dev/ | App Store / Play / MS Store 提出 | ストア申請アプリのみ |
 
 正本の説明: `work-ops-hub/docs/HP_SITES.md`
 
@@ -25,7 +25,7 @@
 
 ストア提出アプリは加えて:
 
-- https://personal-site-taupe-gamma.vercel.app/legal/privacy/
-- https://personal-site-taupe-gamma.vercel.app/legal/terms/
-- https://personal-site-taupe-gamma.vercel.app/support/
-- https://personal-site-taupe-gamma.vercel.app/apps/<slug>/
+- https://personal-site-ymd.pages.dev/legal/privacy/
+- https://personal-site-ymd.pages.dev/legal/terms/
+- https://personal-site-ymd.pages.dev/support/
+- https://personal-site-ymd.pages.dev/apps/<slug>/
