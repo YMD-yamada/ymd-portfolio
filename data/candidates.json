@@ -14,7 +14,7 @@
     {
       "id": "manual-0",
       "name": "ポイントパレット",
-      "url": "https://point-palette-legal.vercel.app/demo",
+      "url": "https://point-palette-legal-ymd.pages.dev/demo",
       "audience": "normal",
       "description": "日本のポイントカード／バーコードをひとつにまとめる家族共有アプリ。オフライン提示・日本語UI。広告なし。",
       "source": "manual",
@@ -25,7 +25,7 @@
       "storeHub": {
         "slug": "point-palette",
         "label": "App Store / Google Play 申請",
-        "url": "https://personal-site-taupe-gamma.vercel.app/apps/point-palette/"
+        "url": "https://personal-site-ymd.pages.dev/apps/point-palette/"
       },
       "icon": "./icons/point-palette.svg"
     },
@@ -43,14 +43,14 @@
       "storeHub": {
         "slug": "timeboard",
         "label": "Microsoft Store 申請",
-        "url": "https://personal-site-taupe-gamma.vercel.app/apps/timeboard/"
+        "url": "https://personal-site-ymd.pages.dev/apps/timeboard/"
       },
       "icon": "./icons/timeboard.svg"
     },
     {
       "id": "manual-2",
       "name": "Triple Triad",
-      "url": "https://triple-triad-orcin.vercel.app",
+      "url": "https://triple-triad-ymd.pages.dev",
       "audience": "normal",
       "description": "FF8トリプルトライアド再現（公式110枚データ・Same/Plus対応）",
       "source": "manual",
@@ -63,7 +63,7 @@
     {
       "id": "manual-3",
       "name": "黒白侵攻",
-      "url": "https://kuroshiro-omega.vercel.app",
+      "url": "https://kuroshiro-ymd.pages.dev",
       "audience": "normal",
       "description": "囲碁と将棋の非対称対戦（黒白侵攻 / Kuroshiro）。手渡し・CPU・オンライン対応。",
       "source": "manual",
@@ -89,7 +89,7 @@
     {
       "id": "manual-5",
       "name": "ちいさなことばずかん",
-      "url": "https://kotoba-zukan.vercel.app",
+      "url": "https://kotoba-zukan-ymd.pages.dev",
       "audience": "kid",
       "description": "タッチでよめる・あそべる子ども向けことば図鑑。もじ練習・クイズ・あそび付き。アカウント不要・オフラインOK。",
       "source": "manual",
@@ -128,7 +128,7 @@
     {
       "id": "manual-8",
       "name": "ぴょんのあそびじま",
-      "url": "https://kids-mini-games.vercel.app",
+      "url": "https://asobijima-ymd.pages.dev",
       "audience": "kid",
       "description": "からだとあたまをつかうスキル島マップ。反応・きおく・かず・いろかたち・おと。個人情報なし・ログインなし。",
       "source": "manual",
